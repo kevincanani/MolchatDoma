@@ -1,0 +1,191 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url(Roboto-Regular.ttf);
+}
+
+body{
+    font-family: 'Roboto';
+    background-color: black;
+    color: white;
+    text-align: center;
+    background-image: url(back.gif);
+    background-size: cover;
+}
+
+#cabecalho{
+    background-image: url("cabecalho.jpg");
+    background-size: cover;
+    text-align: center;
+    img{
+        width: 30%;
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
+    margin-bottom: 60px;
+}
+
+#rodape{
+    background-color: black;
+    margin-bottom: 40px;
+}
+
+.anuncio{
+    margin-bottom: 100px;
+    img{
+        width: 20%;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+}
+
+.img_anuncio{
+    filter: grayscale(100%);
+    transition: 1s ease;
+}
+
+.img_anuncio:hover{
+    transform: scale(1.2);
+    filter: grayscale(0%);
+    transition: 1s ease;
+}
+
+a:link {
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+}
+  
+a:visited {
+    color: white;
+    background-color: transparent;
+    text-decoration: none;
+}
+  
+a:hover {
+    color: #fbcb53;
+    background-color: transparent;
+    text-decoration: underline;
+}
+  
+a:active {
+    color: #af8e3b;
+    background-color: transparent;
+}
+
+.frase{
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+
+.links{
+    display: flex;
+    justify-content: space-around;
+}
+
+.a{
+    img{
+        width: 20%;
+    }
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+#backvideo{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%; 
+    min-height: 100%;
+    z-index: -1;
+}
+
+hr{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.historico{
+    font-size: larger;
+    margin-right: 40px;
+    margin-left: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img{
+        width: 30%;
+        margin-left: 60px;
+        margin-right: 60px;
+        margin-bottom: 60px;
+        margin-top: 60px;
+    }
+}
+
+.frase{
+    font-style: italic;
+}
+
+.membros{
+    font-size: larger;
+    margin-right: 40px;
+    margin-left: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img{
+        border: solid gray 2px;
+        width: 30%;
+        margin-left: 60px;
+        margin-right: 60px;
+        margin-bottom: 60px;
+        margin-top: 60px;
+    }
+}
+
+.pitchfork{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-right: 30px;
+    margin-left: 30px;
+    display: inline-block;
+    width: 300px;
+    padding: 70px;
+    background-color: #fbcb53;
+    color: #000;
+}
+
+table, th, td{
+    padding: 25px;
+    border-collapse: collapse;
+    font-size: larger;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-bottom: 2px solid gray;
+    tr:hover {background-color: gray;}
+}
+
+th{
+    text-align: center;
+}
+
+table{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#video{
+    margin-bottom: 10px;
+    width: 75%;
+}
+
+.link_youtube{
+    display: block;
+    margin-bottom: 100px;
+}
+
+.letreiro{
+    img{
+        width: 30%;
+    }
+}
